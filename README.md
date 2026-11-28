@@ -1,4 +1,8 @@
-# lambda-helper.ts
+<p align="center"><img src="docs/assets/banner.png" alt="lambda-helper.ts: Generate GitHub header images in SVG or PNG on AWS Lambda" width="880"></p>
+<p align="center"><strong>Generate GitHub header images in SVG or PNG on AWS Lambda</strong></p>
+<p align="center"><a href="https://github.com/conao3/lambda-helper.ts/stargazers"><img src="https://img.shields.io/github/stars/conao3/lambda-helper.ts?style=flat" alt="GitHub stars"></a></p>
+<p align="center"><a href="#installation">Installation</a> | <a href="#api-endpoints">API Endpoints</a> | <a href="#license">License</a></p>
+<h1>lambda-helper.ts</h1>
 
 A TypeScript-based AWS Lambda helper service for generating dynamic GitHub repository header images. Built with the Serverless Framework and Express-style routing.
 
