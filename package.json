@@ -25,9 +25,13 @@
     "author": "The serverless webpack authors (https://github.com/elastic-coders/serverless-webpack)",
     "license": "MIT",
     "overrides": {
-        "minimatch": "^11.0.1"
+        "minimatch": "^11.0.10",
+        "cross-spawn": "^7.1.2",
+        "terser": "^5.51.4"
     },
     "resolutions": {
-        "minimatch": "^11.0.1"
+        "minimatch": "^11.0.10",
+        "cross-spawn": "^7.1.2",
+        "terser": "^5.51.4"
     }
 }
