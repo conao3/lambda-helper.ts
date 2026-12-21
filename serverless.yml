@@ -7,6 +7,10 @@ plugins:
   - serverless-offline
   - serverless-express
 
+custom:
+  webpack:
+    includeModules: true
+
 provider:
   name: aws
   runtime: nodejs24.x

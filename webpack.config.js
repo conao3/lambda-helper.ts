@@ -20,6 +20,7 @@ module.exports = {
         filename: '[name].js',
     },
     target: 'node',
+    externals: { sharp: 'commonjs sharp' },
     module: {
         rules: [
             // all files with a `.ts` or `.tsx` extension will be handled by `ts-loader`
