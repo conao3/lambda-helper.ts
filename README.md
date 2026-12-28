@@ -26,7 +26,7 @@ Request an SVG or PNG header image from the deployed API Gateway base URL:
 curl -o header.svg "https://<api-endpoint>/header/my-project.svg"
 
 # Render a 1000x170 PNG header with custom hex colors
-curl -o header.png "https://<api-endpoint>/header/my-project.png?forground=FFFFFF&background=1E293B"
+curl -o header.png "https://<api-endpoint>/header/my-project.png?foreground=FFFFFF&background=1E293B"
 ```
 
 ## API endpoints
@@ -40,7 +40,7 @@ curl -o header.png "https://<api-endpoint>/header/my-project.png?forground=FFFFF
 
 Query parameters for `/header/:str.svg` and `/header/:str.png`:
 
-- `forground`: Hex text color without `#` (default `FFF`; matches the exact spelling in `handler.ts`).
+- `foreground`: Hex text color without `#` (default `FFF`; legacy `forground` alias is also accepted).
 - `background`: Hex background color without `#` (default `222`).
 
 ## License
