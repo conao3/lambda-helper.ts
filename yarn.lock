@@ -800,14 +800,14 @@
     "@jridgewell/resolve-uri" "^3.1.0"
     "@jridgewell/sourcemap-codec" "^1.4.14"
 
-"@jsep-plugin/assignment@^1.3.0":
+"@jsep-plugin/assignment@^1.4.0":
   version "1.4.0"
-  resolved "https://registry.npmjs.org/@jsep-plugin/assignment/-/assignment-1.4.0.tgz"
+  resolved "https://registry.yarnpkg.com/@jsep-plugin/assignment/-/assignment-1.4.0.tgz#b1278faf785da77d3312a62cc320a1d10962b8da"
   integrity sha512-nw2Px23Eirx0PFTVoPrb3FEq9Wkmg6vxcDtt38MtBCf1G0tjLCB9cK+3seOXyiw+6+aalgYhvJabQbWwMVKlEQ==
 
-"@jsep-plugin/regex@^1.0.4":
+"@jsep-plugin/regex@^1.1.0":
   version "1.1.0"
-  resolved "https://registry.npmjs.org/@jsep-plugin/regex/-/regex-1.1.0.tgz"
+  resolved "https://registry.yarnpkg.com/@jsep-plugin/regex/-/regex-1.1.0.tgz#3460b0b84cf3294dbfee86a3928d944589a739b8"
   integrity sha512-2Vkbda+XRjK6VTI6Lrh0sNBuMT8mZ51EhqMvO+V2rSdmqjs7NAGssxPZfkL23EFzYfSrvxyd1ZjOdqPQMM50og==
 
 "@smithy/core@^3.33.2", "@smithy/core@^3.38.0", "@smithy/core@^3.39.0", "@smithy/core@^3.40.0":
@@ -1582,7 +1582,7 @@ debug@2.6.9:
   dependencies:
     ms "2.0.0"
 
-debug@^4.1.0, debug@^4.3.4:
+debug@^4.3.4:
   version "4.4.3"
   resolved "https://registry.npmjs.org/debug/-/debug-4.4.3.tgz"
   integrity sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA==
@@ -2028,9 +2028,9 @@ js-string-escape@^1.0.1:
   resolved "https://registry.npmjs.org/js-string-escape/-/js-string-escape-1.0.1.tgz"
   integrity sha512-Smw4xcfIQ5LVjAOuJCvN/zIodzA/BBSsluuoSykP+lUvScIi4U6RJLfwHet5cxFnCswUjISV8oAXaqaJDY3chg==
 
-jsep@^1.4.0:
+jsep@^1.6.0:
   version "1.6.0"
-  resolved "https://registry.npmjs.org/jsep/-/jsep-1.6.0.tgz"
+  resolved "https://registry.yarnpkg.com/jsep/-/jsep-1.6.0.tgz#21a1ebd9a4f858e6c58ffd05e3492e31d29fd8b0"
   integrity sha512-Y8Tr54CX7B5YGAwo7/n8eumidEX3Opx98RyyQVnlHqUaZcPA8uUzL2v1rshr9ypW9Q6hNjfJtg3sL+8kaNE7TA==
 
 json-schema-traverse@^1.0.0:
@@ -2038,19 +2038,14 @@ json-schema-traverse@^1.0.0:
   resolved "https://registry.npmjs.org/json-schema-traverse/-/json-schema-traverse-1.0.0.tgz"
   integrity sha512-NM8/P9n3XjXhIZn1lLhkFaACTOURQXjWhV4BA/RnOv8xvgqtqpAX9IO4mRQxSx1Rlo4tqzeqb0sOlruaOy3dug==
 
-json-stringify-safe@^5.0.1:
-  version "5.0.1"
-  resolved "https://registry.npmjs.org/json-stringify-safe/-/json-stringify-safe-5.0.1.tgz"
-  integrity sha512-ZClg6AaYvamvYEE82d3Iyd3vSSIjQ+odgjaTzRuO3s7toCdFKczob2i0zCh7JE8kWn17yvAWhUVxvqGwUalsRA==
-
-jsonpath-plus@^10.4.0:
-  version "10.4.0"
-  resolved "https://registry.npmjs.org/jsonpath-plus/-/jsonpath-plus-10.4.0.tgz"
-  integrity sha512-T92WWatJXmhBbKsgH/0hl+jxjdXrifi5IKeMY02DWggRxX0UElcbVzPlmgLTbvsPeW1PasQ6xE2Q75stkhGbsA==
+jsonpath-plus@^11.0.1:
+  version "11.3.0"
+  resolved "https://registry.yarnpkg.com/jsonpath-plus/-/jsonpath-plus-11.3.0.tgz#5a04de6ba222bc2902acd3deb2fee23e512534e6"
+  integrity sha512-l7zpg7itqXMNbyVXrPWvR0976Rx2cirJ1Stqt3Xf/2VYPlMMefgnAGJ7WQNMkvO5nxhTspZdlGE/p5SH3cW8mw==
   dependencies:
-    "@jsep-plugin/assignment" "^1.3.0"
-    "@jsep-plugin/regex" "^1.0.4"
-    jsep "^1.4.0"
+    "@jsep-plugin/assignment" "^1.4.0"
+    "@jsep-plugin/regex" "^1.1.0"
+    jsep "^1.6.0"
 
 jsonschema@^1.5.0:
   version "1.5.0"
@@ -2183,15 +2178,6 @@ negotiator@0.6.3:
   resolved "https://registry.npmjs.org/negotiator/-/negotiator-0.6.3.tgz"
   integrity sha512-+EUsqGPLsM+j/zdChZjsnX51g4XrHFOIXwfnCVPGlQk/k5giakcKsuxCObBRu6DSm9opw/O6slWbJdghQM4bBg==
 
-nock@^13.5.6:
-  version "13.5.6"
-  resolved "https://registry.npmjs.org/nock/-/nock-13.5.6.tgz"
-  integrity sha512-o2zOYiCpzRqSzPj0Zt/dQ/DqZeYoaQ7TUonc/xUPjCGl9WeHpNbxgVvOquXYAaJzI0M9BXV3HTzG0p8IUAbBTQ==
-  dependencies:
-    debug "^4.1.0"
-    json-stringify-safe "^5.0.1"
-    propagate "^2.0.0"
-
 node-releases@^2.0.60:
   version "2.0.64"
   resolved "https://registry.npmjs.org/node-releases/-/node-releases-2.0.64.tgz"
@@ -2285,11 +2271,6 @@ process@^0.11.10:
   version "0.11.10"
   resolved "https://registry.npmjs.org/process/-/process-0.11.10.tgz"
   integrity sha512-cdGef/drWFoydD1JsMzuFf8100nZl+GT+yacc2bEced5f9Rjk4z+WtFUTBu9PhOi9j/jfmBPu0mMEY4wIdAF8A==
-
-propagate@^2.0.0:
-  version "2.0.1"
-  resolved "https://registry.npmjs.org/propagate/-/propagate-2.0.1.tgz"
-  integrity sha512-vGrhOavPSTz4QVNuBNdcNXePNdNMaO1xj9yBeH1ScQPjk/rhg9sSlCXPhMkFuaNNW/syTvYqsnbIJxMBfRbbag==
 
 proxy-addr@~2.0.7:
   version "2.0.8"
@@ -2431,10 +2412,10 @@ serverless-http@^4.0.0:
   resolved "https://registry.npmjs.org/serverless-http/-/serverless-http-4.0.0.tgz"
   integrity sha512-KKl9h1+VApX9y2vHsVMogf906UXBwO3FDYiWPzqS0mCjEEx4Sx91JrssbWA7RN43HBuxrtoh8MkocZPvjyGnLg==
 
-serverless-offline@^14.8.5:
-  version "14.8.5"
-  resolved "https://registry.npmjs.org/serverless-offline/-/serverless-offline-14.8.5.tgz"
-  integrity sha512-20TD6ccW2L+QHAW0VRVYYN+1GEMeVHDzuIqzImDVQRzcP1ZUeu9lyu2UJObA11+8CdcGcf55RrFcgKi3874BqQ==
+serverless-offline@^14.8.8:
+  version "14.8.8"
+  resolved "https://registry.yarnpkg.com/serverless-offline/-/serverless-offline-14.8.8.tgz#a1489c52df4cfd13ccffb6523451a12a5a1fcbee"
+  integrity sha512-OCzWbBVn8/CmEkkggew/1taHaG2F1zNQXHY7qb0qeCMmzWS0373tSupf42GHUOQVB/tnz0/Ylqz2hCmre/vmfA==
   dependencies:
     "@aws-sdk/client-lambda" "^3.1152.0"
     "@hapi/boom" "^10.0.1"
@@ -2450,13 +2431,11 @@ serverless-offline@^14.8.5:
     java-invoke-local "0.0.6"
     jose "^5.10.0"
     js-string-escape "^1.0.1"
-    jsonpath-plus "^10.4.0"
+    jsonpath-plus "^11.0.1"
     jsonschema "^1.5.0"
     jszip "^3.10.2"
     luxon "^3.7.2"
-    nock "^13.5.6"
     p-memoize "^7.1.1"
-    tree-kill "^1.2.2"
     tsx "4.23.14"
     velocityjs "^2.1.7"
     ws "^8.22.0"
@@ -2728,11 +2707,6 @@ toidentifier@~1.0.1:
   resolved "https://registry.npmjs.org/toidentifier/-/toidentifier-1.0.1.tgz"
   integrity sha512-o5sSPKEkg/DIQNmH43V0/uerLrpzVedkUh8tGNvaeXpfpuwjKenlSox/2O/BTlZUtEe+JG7s5YhEz608PlAHRA==
 
-tree-kill@^1.2.2:
-  version "1.2.2"
-  resolved "https://registry.npmjs.org/tree-kill/-/tree-kill-1.2.2.tgz"
-  integrity sha512-L0Orpi8qGpRG//Nd+H90vFB+3iHnue1zSSGmNOOCh1GLJ7rUKVwV2HvijphGQS2UmhUZewS9VgvxYIdgr+fG1A==
-
 ts-loader@^10.0.0:
   version "10.0.0"
   resolved "https://registry.npmjs.org/ts-loader/-/ts-loader-10.0.0.tgz#13ee0c2e8579b573b8a27e6a7becb9aa43e6faf4"
@@ -2853,10 +2827,10 @@ webpack-sources@^3.8.0:
   resolved "https://registry.npmjs.org/webpack-sources/-/webpack-sources-3.8.1.tgz#7cf75ecf24983e53725398acdf6ddfe7fa89af81"
   integrity sha512-OjcooOB+EABwfODAWGMN+SU8RLET9q1maeasrRq1gHprkMwRV0N6xwEOrZsHyZPuNFBaY6StBn9TZUIOgXPHig==
 
-webpack@^5.114.1:
-  version "5.114.1"
-  resolved "https://registry.npmjs.org/webpack/-/webpack-5.114.1.tgz#9f3c227ba36429fe16b93436720c475fbad9e265"
-  integrity sha512-4Qn2TjFK4qojchebykPuxbCMuivN1Ohzr7TtjfsnAsILgHoLBEhEXySI5TaHItJwJMpeyzXcMr889+tRVl5TSg==
+webpack@^5.114.4:
+  version "5.114.4"
+  resolved "https://registry.yarnpkg.com/webpack/-/webpack-5.114.4.tgz#713d158dbc70e0bd4baa9fa1ccd1e344b546f863"
+  integrity sha512-GxrIRtYblZdYnP29h0N/WMG10+2E4vqrsEJV60VPKFitXF4xfUlFF4I9KZviOe1YzNHrIME4Q2N8tIfcCAWw4g==
   dependencies:
     "@types/estree" "^1.0.8"
     "@types/json-schema" "^7.0.15"
