@@ -25,12 +25,12 @@
     "author": "The serverless webpack authors (https://github.com/elastic-coders/serverless-webpack)",
     "license": "Apache-2.0",
     "overrides": {
-        "minimatch": "^11.0.10",
+        "minimatch": "^11.0.31",
         "cross-spawn": "^7.1.2",
         "terser": "^5.51.4"
     },
     "resolutions": {
-        "minimatch": "^11.0.10",
+        "minimatch": "^11.0.31",
         "cross-spawn": "^7.1.2",
         "terser": "^5.51.4"
     }
